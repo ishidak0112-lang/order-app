@@ -1,0 +1,41 @@
+/**
+ * @file FooterNav.module.css
+ * @description FooterNav コンポーネント専用のスタイル（スマホ下部固定ナビゲーション）を定義
+ * @author USER
+ * @created 2025-09-28
+ * @updated 2025-09-28
+ */
+
+.footerNav {
+  display: flex;
+  justify-content: space-around;
+  background-color: white;
+  border-top: 1px solid #e5e7eb;
+  padding: 0.6rem 0;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  z-index: 50;
+  box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.navItem {
+  flex: 1;
+  text-align: center;
+  font-size: 0.8rem;
+  color: #6b7280;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.navItem:hover {
+  color: #374151;
+}
+
+.active {
+  color: #1976d2;
+  font-weight: bold;
+}

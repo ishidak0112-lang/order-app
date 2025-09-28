@@ -1,0 +1,22 @@
+/**
+ * @file variables.css
+ * @description 共通で利用するテーマカラーやフォントを定義
+ * @author USER
+ * @created 2025-09-28
+ * @updated 2025-09-28
+ */
+
+/* テーマカラー */
+:root {
+  --color-primary: #2563eb; /* 青系 */
+  --color-secondary: #16a34a; /* 緑系 */
+  --color-accent: #f97316; /* オレンジ系 */
+  --color-danger: #dc2626; /* 赤系 */
+  --color-text: #111827; /* 黒系 */
+  --color-bg: #f9fafb; /* 薄いグレー */
+}
+
+/* フォント設定 */
+body {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+}

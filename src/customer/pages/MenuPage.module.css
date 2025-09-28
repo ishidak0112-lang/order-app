@@ -1,0 +1,192 @@
+/**
+ * @file MenuPage.module.css
+ * @description メニューページのスタイル定義
+ *              - 注文リストボタン (FAB)
+ *              - モーダル
+ *              - 商品リストテーブル
+ *              - カテゴリ横スクロール (モバイル最適化)
+ * @author USER
+ * @created 2025-09-28
+ * @updated 2025-09-29
+ */
+
+h2 {
+  text-align: center;
+}
+
+/* ===============================
+   フローティングアクションボタン (注文リストボタン)
+   =============================== */
+.fab {
+  position: fixed;
+  bottom: 80px; /* フッターの少し上に配置 */
+  right: 20px;
+  background: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 14px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  transition: background 0.2s ease;
+  z-index: 1000;
+}
+
+.fab:hover {
+  background: #1259a6;
+}
+
+/* ===============================
+   モーダル
+   =============================== */
+.modalOverlay {
+  position: fixed;
+  inset: 0; /* 上下左右を0にして全画面オーバーレイ */
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.modal {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 600px;
+  max-height: 80%;
+  overflow-y: auto; /* コンテンツが長い場合スクロール */
+  box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+/* ===============================
+   注文リストテーブル
+   =============================== */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 16px;
+}
+
+.table th,
+.table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+.deleteBtn {
+  background: #e53935;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.deleteBtn:hover {
+  background: #c62828;
+}
+
+.total {
+  font-weight: bold;
+  text-align: right;
+  margin-top: 8px;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.submitBtn {
+  background: #1976d2;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.submitBtn:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+/* ===============================
+   横スクロールカテゴリ
+   =============================== */
+.categoryHeader {
+  display: flex;
+  overflow-x: auto; /* 横スクロール可能 */
+  gap: 8px;
+  padding: 8px 12px;
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  white-space: nowrap; /* 改行せず横並び */
+  -webkit-overflow-scrolling: touch; /* スマホでスムーズスクロール */
+  scrollbar-width: none; /* Firefox */
+}
+
+.categoryHeader::-webkit-scrollbar {
+  display: none; /* Chrome / Safari */
+}
+
+/* ===============================
+   カテゴリボタン
+   =============================== */
+.categoryButton {
+  flex: 0 0 auto; /* 横スクロール対応 */
+  padding: 8px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 9999px; /* pill型ボタン */
+  background: #f9fafb;
+  color: #374151;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.categoryButton:hover {
+  background: #f3f4f6;
+}
+
+.categoryButton.active {
+  background: #2563eb;
+  color: #fff;
+  border-color: #2563eb;
+  font-weight: bold;
+}
+
+/* ===============================
+   注文リストボタン
+   =============================== */
+.fab {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  background: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 14px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.badge {
+  background: #e53935;
+  color: white;
+  border-radius: 50%;
+  padding: 2px 8px;
+  margin-left: 8px;
+  font-size: 12px;
+}

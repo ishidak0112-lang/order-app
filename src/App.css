@@ -1,0 +1,27 @@
+/**
+ * @file App.css
+ * @description 全体の共通スタイル
+ * グローバルに適用するリセットやベースデザインを定義する
+ * @author USER
+ * @created 2025-09-27
+ * @updated 2025-09-27
+ */
+
+/* 全体のリセット */
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #f4f6f9;
+  color: #333;
+}
+
+/* ナビゲーションリンク */
+/* nav a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #1976d2;
+}
+
+nav a:hover {
+  text-decoration: underline;
+} */

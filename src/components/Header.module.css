@@ -1,0 +1,19 @@
+/**
+ * @file Header.module.css
+ * @description Header コンポーネント専用のスタイル定義
+ * @author USER
+ * @created 2025-09-28
+ * @updated 2025-09-28
+ */
+
+.header {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+.title {
+  font-size: 1.25rem;
+  font-weight: bold;
+}

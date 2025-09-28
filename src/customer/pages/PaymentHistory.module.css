@@ -1,0 +1,28 @@
+/**
+ * @file PaymentHistory.module.css
+ * @description 会計履歴画面のスタイル定義
+ * @created 2025-09-28
+ * @updated 2025-09-28
+ */
+
+h2 {
+  text-align: center;
+}
+
+/* コンテナ全体の余白 */
+.container {
+  padding: 16px;
+}
+
+/* リスト本体 */
+.list {
+  list-style: none; /* デフォルトの箇条書きスタイルを消す */
+  padding: 0;
+  margin: 0;
+}
+
+/* 各履歴項目 */
+.list li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee; /* 区切り線で見やすく */
+}

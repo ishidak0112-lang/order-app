@@ -1,0 +1,45 @@
+/**
+ * @file Button.module.css
+ * @description Button コンポーネント専用のスタイル定義。variantで見た目を切り替え可能にする
+ * @author USER
+ * @created 2025-09-28
+ * @updated 2025-09-28
+ */
+
+.button {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+/* 各バリエーション */
+.primary {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+.primary:hover {
+  background-color: #1d4ed8;
+}
+
+.secondary {
+  background-color: var(--color-secondary);
+  color: white;
+}
+
+.secondary:hover {
+  background-color: #15803d;
+}
+
+.danger {
+  background-color: var(--color-danger);
+  color: white;
+}
+
+.danger:hover {
+  background-color: #b91c1c;
+}

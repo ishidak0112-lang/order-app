@@ -1,0 +1,28 @@
+/**
+ * @file OrderHistory.module.css
+ * @description 注文履歴画面のスタイル定義
+ * @created 2025-09-28
+ * @updated 2025-09-28
+ */
+
+h2 {
+  text-align: center;
+}
+
+/* コンテナ全体 */
+.container {
+  padding: 16px;
+}
+
+/* リスト本体 */
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* 各注文項目 */
+.list li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}

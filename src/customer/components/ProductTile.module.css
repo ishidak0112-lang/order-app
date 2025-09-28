@@ -1,0 +1,66 @@
+/**
+ * @file ProductTile.module.css
+ * @description 商品タイルのスタイル（画像・名前・価格を縦並び表示） 
+ * @author USER
+ * @created 2025-09-28
+ * @updated 2025-09-28
+ */
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  background: white;
+  cursor: pointer;
+  transition: background 0.2s;
+  min-height: 100px; /* ✅ 高さを一定にする */
+}
+
+.card:hover {
+  background: #f9fafb;
+}
+
+/* 左側: 商品名と詳細、金額 */
+.left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.name {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.detail {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+/* ✅ 金額を商品名の下に右寄せ */
+.price {
+  font-size: 15px;
+  font-weight: bold;
+  color: #2563eb;
+  text-align: right;
+}
+
+/* 右側: 画像 */
+.right {
+  width: 130px; /* ✅ 画像エリアの固定幅 */
+  display: flex;
+  justify-content: flex-end;
+}
+
+.image {
+  width: 120px;
+  height: 100px;
+  object-fit: cover; /* ✅ 縦横比を維持してトリミング */
+  border-radius: 5px;
+}
